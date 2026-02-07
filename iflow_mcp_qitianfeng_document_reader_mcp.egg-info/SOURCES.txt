@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+document_reader_mcp/__init__.py
+document_reader_mcp/server.py
+document_reader_mcp/simple_diagram_reader.py
+iflow_mcp_qitianfeng_document_reader_mcp.egg-info/PKG-INFO
+iflow_mcp_qitianfeng_document_reader_mcp.egg-info/SOURCES.txt
+iflow_mcp_qitianfeng_document_reader_mcp.egg-info/dependency_links.txt
+iflow_mcp_qitianfeng_document_reader_mcp.egg-info/entry_points.txt
+iflow_mcp_qitianfeng_document_reader_mcp.egg-info/requires.txt
+iflow_mcp_qitianfeng_document_reader_mcp.egg-info/top_level.txt

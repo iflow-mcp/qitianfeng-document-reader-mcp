@@ -1384,3 +1384,6 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+def cli():
+    """CLI入口点 - 同步函数用于console_scripts"""
+    asyncio.run(main())

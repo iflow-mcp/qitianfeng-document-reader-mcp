@@ -1,0 +1,2 @@
+[console_scripts]
+document-reader-mcp = document_reader_mcp.server:cli
